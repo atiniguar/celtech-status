@@ -52,7 +52,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/pretups.celtech.com.gt.ico",
     "slug": "pretups",
     "status": "up",
-    "uptime": "98.40%",
+    "uptime": "98.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -204,13 +204,13 @@
     "url": "http://altoque.celtech.com.gt:8080/index.xhtml",
     "icon": "https://icons.duckduckgo.com/ip3/altoque.celtech.com.gt.ico",
     "slug": "altoque",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.08%",
     "uptimeYear": "99.33%",
-    "time": 576,
+    "time": 577,
     "timeDay": 790,
     "timeWeek": 728,
     "timeMonth": 830,
@@ -223,7 +223,8 @@
       "2026-07-26": 600,
       "2026-08-30": 603,
       "2026-09-27": 611,
-      "2026-11-01": 404
+      "2026-11-01": 404,
+      "2026-11-29": 1
     }
   },
   {
@@ -231,11 +232,11 @@
     "url": "https://fel.celtech.com.gt/index.jsp",
     "icon": "https://icons.duckduckgo.com/ip3/fel.celtech.com.gt.ico",
     "slug": "fel",
-    "status": "up",
+    "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "94.98%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "94.97%",
     "uptimeYear": "98.43%",
     "time": 498,
     "timeDay": 433,
@@ -253,7 +254,8 @@
       "2026-09-28": 1315,
       "2026-09-27": 981,
       "2026-11-02": 1344,
-      "2026-11-01": 857
+      "2026-11-01": 857,
+      "2026-11-29": 1
     }
   }
 ]
